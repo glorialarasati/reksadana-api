@@ -1,0 +1,67 @@
+[
+  {
+    "id": "PU_MANDIRI",
+    "name": "Mandiri Investa Pasar Uang",
+    "category": "Pasar Uang",
+    "manager": "Mandiri Manajemen Investasi",
+    "nav": 1545.50,
+    "returnOneYear": 5.12,
+    "aum": "Rp 12.8 Triliun",
+    "risk": "Rendah",
+    "rating": 4.8,
+    "description": "Reksa Dana Mandiri Investa Pasar Uang bertujuan memberikan perlindungan kapital yang tinggi dan mempertahankan likuiditas yang ketat melalui penempatan pada instrumen pasar uang domestik seperti deposito berjangka dan obligasi dengan jatuh tempo kurang dari satu tahun.",
+    "navHistory": [1522.1, 1523.5, 1525.0, 1526.4, 1527.8, 1535.0, 1545.50]
+  },
+  {
+    "id": "PU_BATAVIA",
+    "name": "Batavia Dana Kas Maxima",
+    "category": "Pasar Uang",
+    "manager": "Batavia Prosperindo Aset Manajemen",
+    "nav": 1862.30,
+    "returnOneYear": 5.25,
+    "aum": "Rp 9.2 Triliun",
+    "risk": "Rendah",
+    "rating": 4.7,
+    "description": "Batavia Dana Kas Maxima adalah salah satu reksadana pasar uang terbesar di Indonesia yang berfokus pada instrumen keuangan berkualitas tinggi berjangka pendek demi pertumbuhan investasi yang stabil, aman, dan sangat likuid.",
+    "navHistory": [1840.5, 1842.0, 1843.8, 1845.2, 1847.0, 1855.5, 1862.30]
+  },
+  {
+    "id": "OB_SUCOR",
+    "name": "Sucorinvest Stable Fund",
+    "category": "Obligasi",
+    "manager": "Sucorinvest Asset Management",
+    "nav": 3150.80,
+    "returnOneYear": 8.45,
+    "aum": "Rp 11.2 Triliun",
+    "risk": "Sedang",
+    "rating": 4.9,
+    "description": "Sucorinvest Stable Fund berfokus pada instrumen obligasi korporasi berkualitas dengan rating tinggi untuk memberikan perlindungan nilai modal yang luar biasa dengan imbal hasil bulanan yang sangat stabil dan konsisten.",
+    "navHistory": [3090.0, 3095.0, 3102.0, 3108.0, 3112.1, 3130.5, 3150.80]
+  },
+  {
+    "id": "SH_SUCOR",
+    "name": "Sucorinvest Sharia Equity Fund",
+    "category": "Saham",
+    "manager": "Sucorinvest Asset Management",
+    "nav": 18950.00,
+    "returnOneYear": 17.20,
+    "aum": "Rp 5.4 Triliun",
+    "risk": "Tinggi",
+    "rating": 4.9,
+    "description": "Portofolio saham syariah yang agresif dengan kapitalisasi pasar menengah ke kecil yang memiliki fundamental solid dan pertumbuhan sangat cepat di Indonesia. Memberikan potensi return jangka panjang yang eksponensial.",
+    "navHistory": [17900.0, 18100.0, 17850.0, 18200.0, 18350.0, 18650.0, 18950.00]
+  },
+  {
+    "id": "SH_SCHRODER",
+    "name": "Schroder Dana Prestasi Plus",
+    "category": "Saham",
+    "manager": "Schroder Investment Management",
+    "nav": 32900.40,
+    "returnOneYear": 14.85,
+    "aum": "Rp 14.1 Triliun",
+    "risk": "Tinggi",
+    "rating": 4.8,
+    "description": "Salah satu reksadana saham blue-chip legendaris di Indonesia, berinvestasi utama pada saham-saham indeks LQ45 berkapitalisasi pasar besar untuk memberikan pertumbuhan kekayaan jangka panjang sejalan dengan pertumbuhan ekonomi nasional.",
+    "navHistory": [32100.0, 31800.0, 32300.0, 32050.0, 32500.0, 32700.0, 32900.40]
+  }
+]
